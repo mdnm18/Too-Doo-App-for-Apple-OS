@@ -1,0 +1,6 @@
+.DS_Store
+.idea/
+TooDooApp.swiftpm/.build/
+xcuserdata/
+*.xcworkspace
+*.xcuserdatad
